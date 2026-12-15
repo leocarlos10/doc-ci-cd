@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovilStore — Celulares</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Movil<span>Store</span></a>
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ventajas">Ventajas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__tag">Nueva colección 2026</p>
+          <h1>Encuentra el celular perfecto para ti</h1>
+          <p class="hero__desc">
+            Los últimos modelos con envío gratis, garantía oficial y hasta 12 meses sin intereses.
+          </p>
+          <a href="#catalogo" class="btn">Ver catálogo</a>
+        </div>
+        <div class="hero__phone" aria-hidden="true">
+          <div class="phone phone--hero">
+            <span class="phone__notch"></span>
+            <span class="phone__screen"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <div class="container">
+        <h2 class="section-title">Catálogo de celulares</h2>
+        <p class="section-subtitle">Modelos destacados por su rendimiento, cámara y batería.</p>
+
+        <div class="grid">
+          <article class="card">
+            <div class="card__media card__media--blue">
+              <div class="phone">
+                <span class="phone__notch"></span>
+                <span class="phone__screen"></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="badge">Nuevo</span>
+              <h3>Galaxy Nova X</h3>
+              <p class="card__specs">6.7" AMOLED · 256 GB · 50 MP</p>
+              <p class="card__price">$899 <small>USD</small></p>
+              <button class="btn btn--outline" type="button">Comprar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media card__media--purple">
+              <div class="phone">
+                <span class="phone__notch"></span>
+                <span class="phone__screen"></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="badge badge--sale">-15%</span>
+              <h3>Pixel Wave 9</h3>
+              <p class="card__specs">6.3" OLED · 128 GB · 48 MP</p>
+              <p class="card__price">$699 <small>USD</small></p>
+              <button class="btn btn--outline" type="button">Comprar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media card__media--green">
+              <div class="phone">
+                <span class="phone__notch"></span>
+                <span class="phone__screen"></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="badge">Top ventas</span>
+              <h3>iPhone Air 17</h3>
+              <p class="card__specs">6.1" Super Retina · 256 GB · 48 MP</p>
+              <p class="card__price">$1,099 <small>USD</small></p>
+              <button class="btn btn--outline" type="button">Comprar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media card__media--orange">
+              <div class="phone">
+                <span class="phone__notch"></span>
+                <span class="phone__screen"></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="badge">Gamer</span>
+              <h3>Xiaomi Pulse Pro</h3>
+              <p class="card__specs">6.8" AMOLED 144 Hz · 512 GB · 64 MP</p>
+              <p class="card__price">$799 <small>USD</small></p>
+              <button class="btn btn--outline" type="button">Comprar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media card__media--red">
+              <div class="phone">
+                <span class="phone__notch"></span>
+                <span class="phone__screen"></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="badge">Nuevo</span>
+              <h3>Moto Edge 5G</h3>
+              <p class="card__specs">6.5" pOLED · 256 GB · 50 MP</p>
+              <p class="card__price">$649 <small>USD</small></p>
+              <button class="btn btn--outline" type="button">Comprar</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media card__media--teal">
+              <div class="phone">
+                <span class="phone__notch"></span>
+                <span class="phone__screen"></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="badge badge--sale">-10%</span>
+              <h3>OnePlus Lite 12</h3>
+              <p class="card__specs">6.4" AMOLED · 128 GB · 50 MP</p>
+              <p class="card__price">$549 <small>USD</small></p>
+              <button class="btn btn--outline" type="button">Comprar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ventajas" class="features">
+      <div class="container">
+        <h2 class="section-title">¿Por qué comprar con nosotros?</h2>
+        <div class="features__grid">
+          <div class="feature">
+            <span class="feature__icon">🚚</span>
+            <h3>Envío gratis</h3>
+            <p>Entregamos en 24 a 48 horas en todo el país.</p>
+          </div>
+          <div class="feature">
+            <span class="feature__icon">🛡️</span>
+            <h3>Garantía oficial</h3>
+            <p>Todos nuestros equipos incluyen 12 meses de garantía.</p>
+          </div>
+          <div class="feature">
+            <span class="feature__icon">💳</span>
+            <h3>Pagos flexibles</h3>
+            <p>Tarjetas, transferencias y hasta 12 meses sin intereses.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto" class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 MovilStore — Todos los derechos reservados.</p>
+      <p>contacto@movilstore.com · +51 987 654 321</p>
+    </div>
+  </footer>
+</body>
+</html>

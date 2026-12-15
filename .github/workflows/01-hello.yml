@@ -16,3 +16,12 @@ jobs:
 
             - name: ver archivos disponibles
               run: ls -la
+
+    repo-files:
+        runs-on: ubuntu-24.04
+        steps:
+            - name: Descargar el repositorio
+              uses: actions/checkout@v6
+
+            - name: Listar archivos del repositorio
+              run: ls -la
