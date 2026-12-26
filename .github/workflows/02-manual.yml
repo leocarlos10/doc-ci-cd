@@ -50,4 +50,4 @@ jobs:
               if: ${{!inputs.dry-run }}
               run: |
                   echo "Desplegando en el entorno: $ENVIRONMENT"
-                  # Aquí irían los comandos de despliegue reales
+                  # cambios de despliegue reales, como a un vps en producción
