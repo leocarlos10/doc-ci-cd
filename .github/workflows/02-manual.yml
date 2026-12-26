@@ -1,0 +1,53 @@
+name: 02-manual
+
+on:
+    workflow_dispatch:
+        inputs:
+            log-level:
+                description: 'Nivel de log'
+                required: true
+                default: 'info'
+                type: choice
+                options:
+                    - debug
+                    - info
+                    - warning
+                    - error
+
+            environment:
+                description: 'Entorno de despliegue'
+                type: environment
+
+            dry-run:
+                description: 'Simular ejecución'
+                required: false
+                default: false
+                type: boolean
+
+            reason:
+                description: 'Motivo de la ejecución'
+                required: false
+                default: 'Prueba de ejecución manual'
+                type: string
+
+jobs:
+    manual:
+        runs-on: ubuntu-24.04
+        steps:
+            - name: mostrar todos los inputs
+              env:
+                  LOG_LEVEL: ${{ inputs.log-level }}
+                  ENVIRONMENT: ${{ inputs.environment }}
+                  DRY_RUN: ${{ inputs.dry-run }}
+                  REASON: ${{ inputs.reason }}
+              run: |
+                  echo "Nivel de log: $LOG_LEVEL"
+                  echo "Entorno de despliegue: $ENVIRONMENT"
+                  echo "Simular ejecución: $DRY_RUN"
+                  echo "Motivo de la ejecución: $REASON"
+
+            - name: Deploy (solo si no es dry-run)
+              if: ${{!inputs.dry-run }}
+              run: |
+                  echo "Desplegando en el entorno: $ENVIRONMENT"
+                  # Aquí irían los comandos de despliegue reales
